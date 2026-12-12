@@ -1,23 +1,11 @@
-# 👋 你好，我是 Ding
+# Hey, I'm Ding 👋
 
-🤖 AI Agent · Java 后端工程师
+写代码的，拿 AI 整点活。
 
----
+### Projects
 
-## 🧠 技术方向
+**[Agy Lens HUD](https://github.com/shixiaoding/agy-lens-hud)**
 
-AI Agent / 后端系统 / 分布式架构 / 自动化工程
+给 Antigravity CLI 加了个仪表盘。
 
----
-
-## 🛠 技术栈
-
-![Tech](https://skillicons.dev/icons?i=java,php,go,vue,js,docker,linux,git)
-
----
-
-## 📫 联系方式
-
-GitHub：https://github.com/shixiaoding  
-Blog：https://shixiaoding.github.io/oliver-coding/
-QQ：536336091@qq.com
+![Agy Lens HUD 演示，代码审查时显示本次会话触发的 Skill 和 MCP](assets/agy-lens-hud.gif)
